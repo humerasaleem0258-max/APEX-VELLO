@@ -1,0 +1,6 @@
+{
+  "name": "APEX VELO",
+  "description": "3D grand touring racing game with realistic vehicle physics, 6 camera angles, custom upgrades, 3 thrilling tracks, and live WebSocket multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
